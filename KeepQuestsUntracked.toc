@@ -5,6 +5,7 @@
 ## Version: @project-version@
 ## SavedVariables: KeepQuestsUntrackedDB
 ## IconTexture: Interface\Icons\INV_Misc_Note_02
+## X-Curse-Project-ID: 1864764
 ## X-Wago-ID: 56nbJW69
 
 KeepQuestsUntracked.lua
