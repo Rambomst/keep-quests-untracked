@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Keep Quests Untracked
+## Notes: Quests you untrack stay untracked: Blizzard stops putting them back on the quest tracker every time they progress.
+## Author: rambomst
+## Version: @project-version@
+## SavedVariables: KeepQuestsUntrackedDB
+## IconTexture: Interface\Icons\INV_Misc_Note_02
+
+KeepQuestsUntracked.lua
