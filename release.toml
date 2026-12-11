@@ -1,0 +1,12 @@
+schema = 1
+name = "Keep Quests Untracked"
+repository = "Rambomst/keep-quests-untracked"
+changelog = "CHANGELOG.md"
+
+[package]
+folder = "KeepQuestsUntracked"
+suffix = "-forever"
+files = ["KeepQuestsUntracked.toc", "KeepQuestsUntracked.lua", "LICENSE"]
+toc = "KeepQuestsUntracked.toc"
+flavor = "forever"
+interface = 16001
